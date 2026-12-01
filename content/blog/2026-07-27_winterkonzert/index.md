@@ -5,7 +5,7 @@ end: 2027-01-24T20:00:05.536Z
 categories:
   - Sinfonieorchester
 location: Stadthalle Biberach
-banner: sinfonieorchester-des-musikvereins-biberach-2025-foto-herbert-köppen-unter-3-mb.jpg
+banner: foto-solistinnen-2.jpeg.png
 ---
 Den Auftakt bilden die Haydn-Variationen von Johannes Brahms. In diesem Meisterwerk entfaltet Brahms über ein zunächst schlicht und beinahe volksliedhaft anmutendes Thema von Joseph Haydn eine faszinierende Folge von Variationen. Mit großer kompositorischer Kunst verwandelt er die musikalische Grundidee immer wieder neu. 
 Ein besonderer Höhepunkt des Abends ist das Konzert für Flöte und Harfe von Wolfgang Amadeus Mozart. Die perlenden Klänge der Harfe, gespielt von Tatjana von Sybel, und der warme, leuchtende Ton der Flöte, gespielt von Andrea Stemmer, verbinden sich zu einem besonders reizvollen Klangerlebnis. Beide Solistinnen sind Lehrkräfte der Bruno-Frey-Musikschule und schon aus vielen Konzerten bestens bekannt. 
