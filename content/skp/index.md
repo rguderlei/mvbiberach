@@ -18,14 +18,16 @@ Wer Freude am gemeinsamen Musizieren hat und sich gerne zusammen mit Gleichgesin
 
 Aktuelle Informationen finden Sie auch auf dem [Instagram](https://instagram.com/stadtkapelle_biberach?igshid=YmMyMTA2M2Y=)-Account der Stadtkapelle Biberach.
 
-## Termine
+## Termine 2027
 | | |
 | ------ | ------ |
-| 26.06.2026 | &nbsp;&nbsp;Serenade im Spitalhof |
-| 17. - 26.07.2026 | &nbsp;&nbsp;Schützenfest|
-| 17./18.10.2026| &nbsp;&nbsp;Probenwochenende|
-| 15.11.2026 | &nbsp;&nbsp;Herbstkonzert in der Gigelberghalle |
-| 06.01.2026 | &nbsp;&nbsp;Dreikönigskonzert St. Martin |
+| 18.04.2027 | &nbsp;&nbsp;Frühjahrskonzert | 
+| 06.05. - 09.05.2027 | &nbsp;&nbsp;Konzertreise nach Asti |
+| 25.06.2027 | &nbsp;&nbsp;Serenade im Spitalhof |
+| 16. - 25.07.2027 | &nbsp;&nbsp;Schützenfest|
+| 09./10.10.2027| &nbsp;&nbsp;Probenwochenende|
+| 14.11.2027 | &nbsp;&nbsp;Herbstkonzert in der Gigelberghalle |
+| 06.01.2028 | &nbsp;&nbsp;Dreikönigskonzert St. Martin |
 
 
 
