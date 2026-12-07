@@ -12,5 +12,7 @@ Ein besonderer Höhepunkt des Abends ist das Konzert für Flöte und Harfe von W
 
 Nach der Pause erklingt, zum Beethoven-Jahr, die Sinfonie Nr. 5 von Ferdinand Ries, einem Schüler und engem Wegbegleiter Beethovens. Wer genau hinhört kann nach den ersten drei Akkorden ein kurzes Aufscheinen von Beethovens 5. erkennen, was zeigt, dass Ries nicht nur hervorragend komponieren konnte, sondern vielleicht auch eine Portion Humor besaß. Die Klangwelt der frühen Romantik wird in den vier Sätzen auf eindrucksvolle Weise zum Leben erweckt. Der erste Satz beginnt aufgeregt und bleibt selbst in den melodiösen Abschnitten durch musikalische "Zwischenrufe" etwas unruhig. Der zweite Satz bildet mit seinen wunderschönen Kantilenen den Gegenpart dazu. im dritten Satz wird zur Jagd geblasen, im Trio des Satzes werden Dudelsäcke imitiert. Der ungestüm dahineilende letzte Satz überrascht mittendrin mit einer wunderschöne Oboenmelodie, bevor er zu einem fulminanten Schluss kommt.
 
-Wir würden uns sehr freuen, wenn wir Sie in unserem Winterkonzert begrüßen könnten! Der Eintritt ist frei, es gibt keine Platzkarten, freie Platzwahl.\
+Wir würden uns sehr freuen, wenn wir Sie in unserem Winterkonzert begrüßen könnten!
+
+Der Eintritt ist frei, es gibt keine Platzkarten, freie Platzwahl.\
 Spenden sind willkommen!
