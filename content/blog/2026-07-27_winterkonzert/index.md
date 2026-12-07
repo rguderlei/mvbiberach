@@ -12,7 +12,9 @@ Programm:
 Johannes Brahms (1833-1897): Variationen über ein Thema von Haydn op. 56a
 
 Wolfgang Amadeus Mozart (1756-1791): Konzert für Flöte, Harfe und Orchester C-Dur KV 299\
-Allegro – Andantino – Rondo. Allegro
+   Allegro\
+   Andantino\
+   Rondo. Allegro
 
 Solistinnen:\
 Andrea Stemmer, Flöte\
@@ -22,10 +24,12 @@ Pause
 
 \
 Ferdinand Ries (1784-1838): Sinfonie Nr. 5 d-moll op. 112\
-Allegro – Larghetto con moto quasi andante – Allegro assai - Allegro
+   Allegro\
+   Larghetto con moto quasi andante\
+   Allegro assai\
+   Allegro
 
 Den Auftakt des Konzertes bilden die sogenannten Haydn-Variationen von Johannes Brahms. In einem seiner Divertimenti verwendete Joseph Haydn den St. Antonius-Choral, dieses schlichte und beinahe volksliedhaft anmutende Thema entfaltet nun Brahms zu einer faszinierenden Folge von acht Variationen, die in ein groß angelegtes Finale münden. Mit großer kompositorischer Kunst verwandelt Brahms die musikalische Grundidee immer wieder neu, so dass der Choral nur noch erahnt werden kann.
-
 
 Ein besonderer Höhepunkt des Abends ist das Konzert für Flöte und Harfe von Wolfgang Amadeus Mozart. Die perlenden Klänge der Harfe, gespielt von Tatjana von Sybel, und der warme, leuchtende Ton der Flöte, gespielt von Andrea Stemmer, verbinden sich zu einem besonders reizvollen Klangerlebnis. Beide Solistinnen sind Lehrkräfte der Bruno-Frey-Musikschule und schon aus vielen Konzerten bestens bekannt. Tatjana von Sybel studierte in Frankfurt und spielte bereits mit vielen namhaften Orchestern. Andrea Stemmer studierte in Trossingen und Oslo und ist Mitglied des Sinfonieorchesters des Musikvereins Biberach.
 
