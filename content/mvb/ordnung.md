@@ -19,11 +19,11 @@ Der Musikverein unterhält derzeit zwei Orchester, die folgende Namen tragen:
 
 Beschlussfassendes Organ: Vorstand 
 
-Mitglieder des Musikvereins spielen nicht nur in den Orchestern sondern auch regelmäßig oder einmalig zu besonderen Anlässen in kleineren (kammermusikalischen) Ensembles. Diese Ensembles können auf Antrag als Ensemble des Musikvereins geführt werden. Wird ein Ensemble aufgelöst, ist der Vorstand davon in Kenntnis zu setzen.  
+Mitglieder des Musikvereins spielen nicht nur in den Orchestern, sondern auch regelmäßig oder einmalig zu besonderen Anlässen in kleineren (kammermusikalischen) Ensembles. Diese Ensembles können auf Antrag als Ensemble des Musikvereins geführt werden. Wird ein Ensemble aufgelöst, ist der Vorstand davon in Kenntnis zu setzen.  
 
 Aktive Mitglieder können mit Einverständnis des Musikalischen Leiters und des Orchestervorstands befristet beurlaubt werden. Die Befristung darf höchstens 1 Jahr betragen, Verlängerung ist möglich. 
 
-Für einzelne Ständchen oder Umzüge können die Orchestervorstände kurzfristig temporäre Gastdirigenten bestimmen. \[muss das in die Satzung, § 14 Abs. 2?\] 
+Für einzelne Ständchen oder Umzüge können die Orchestervorstände kurzfristig temporäre Gastdirigenten bestimmen. \[Muss das in die Satzung, § 14 Abs. 2?\] 
 
 Der Vertreter des MVB im Vorstand des Fördervereins Biberacher Jugendorchesterinitiative e.V. (JOI) wird vom Vorstand bestimmt. 
 
@@ -46,9 +46,6 @@ Aktive Vereinsmitglieder sind beitragsfrei.
 
 Ehrenmitglieder sind beitragsfrei. 
 
-
-vereinsordnung-mvb-2020-07-30-stand-20260311-sauber.docx   
-Seite 2  
 **3 Eintrittspreisregelung** 
 
 Beschlussfassendes Organ: Vorstand 
@@ -86,23 +83,6 @@ Mitgliederversammlung für Ermäßigungs- und Freikarten der Mitglieder Vorstand
 Beschlussfassendes Organ: Mitgliederversammlung   
 Langjährige aktive Mitglieder erhalten vom Verein folgende Ehrungen: 
 
-**Mitgliedschaft MVB Ehrennadel Urkunde 10 Jahre Bronze** ja 
-
-| Silber  |
-| :---- |
-
-**25 Jahre** ja 
-
-
-vereinsordnung-mvb-2020-07-30-stand-20260311-sauber.docx   
-Seite 3
-
-| Gold  |
-| :---- |
-| **Gold mit Jahreszahl und Kranz**  |
-
-**40 Jahre** ja **50 Jahre** ja **alle weiteren 10 Jahre \> 50 Jahre Gold mit Jahreszahl und Kranz** ja 
-
 Eine eventuell vorangegangene Mitgliedschaft in der Kleinen Schützenmusik Biberach oder im Jugendsinfonieorchester wird bei Vereinseintritt auf die Mitgliedszeit im Musikverein angerechnet. 
 
 Ehrenmitglieder und Persönlichkeiten, die sich langjährig um den Verein oder um die Musik besonders verdient gemacht haben, können auf Beschluss der Mitgliederversammlung ebenfalls geehrt werden.  
@@ -115,7 +95,7 @@ Die Ehrennadeln des Blasmusikverbandes Baden-Württemberg werden ausschließlich
 **6.3 Anerkennung für hundertprozentigen Probenbesuch** 
 
 Beschlussfassendes Organ: Vorstand   
-Aktive mit hundertprozentigem Probenbesuch oder mit nur einer versäumten Probe, bezogen auf das Kalenderjahr, erhalten eine Anerkennung. Aktivitäten in anderen Vereinsensembles oder der Besuch von Veranstaltungen im Auftrag des Vereins gelten als besuchte Probe. 
+Aktive mit hundertprozentigen Probenbesuch oder mit nur einer versäumten Probe, bezogen auf das Kalenderjahr, erhalten eine Anerkennung. Aktivitäten in anderen Vereinsensembles oder der Besuch von Veranstaltungen im Auftrag des Vereins gelten als besuchte Probe. 
 
 **6.4 Anerkennung für besonderes Engagement** 
 
@@ -135,9 +115,6 @@ Beschlussfassendes Organ: Vorstand
 
 Der Musikverein unterhält eine Reihe von vereinseigenen Musikinstrumenten *(Vereinsinstrumente)* und Musikinstrumenten-Zubehör.  
 
-
-vereinsordnung-mvb-2020-07-30-stand-20260311-sauber.docx   
-Seite 4  
 **8.2 Anschaffung von Musikinstrumenten** 
 
 Über die Anschaffung von Musikinstrumenten entscheidet der Vorstand auf Vorschlag des musikalischen Leiters. 
@@ -147,10 +124,10 @@ Der Musikverein erwartet von seinen Mitgliedern, dass sie ihre eigenen Instrumen
 **8.2.1 Instrumente, die nicht nach Hause transportiert werden können** Diese Instrumente samt Zubehör werden nicht dauerhaft verliehen.   
 Beispiel: Schlagzeug 
 
-**8.2.2Instrumente, die nicht dauernd im Orchester besetzt sind** Diese Instrumente samt Zubehör werden nicht dauerhaft verliehen.   
+**8.2.2 Instrumente, die nicht dauernd im Orchester besetzt sind** Diese Instrumente samt Zubehör werden nicht dauerhaft verliehen.   
 Beispiel: Kontrafagott 
 
-**8.2.3Instrumente, deren Anschaffung besonders teuer ist**  
+**8.2.3 Instrumente, deren Anschaffung besonders teuer ist**  
 
 Diese Instrumente werden an aktive Mitglieder verliehen. Es wird ein Leihvertrag abgeschlossen, den der Musikverein jederzeit kündigen kann. Das erforderliche Zubehör beschafft der Instrumentennehmer auf eigene Kosten.  
 
@@ -170,9 +147,6 @@ Der Musikverein beteiligt sich nicht an den laufenden Kosten und den Kosten für
 
 Eine Ausnahme hiervon bilden die nicht dauerhaft verliehenen Instrumente (siehe 8.2.1 und 8.2.2). Hier veranlasst der Instrumentenwart notwendige Reparaturen auf Rechnung des Musikvereins. 
 
-
-vereinsordnung-mvb-2020-07-30-stand-20260311-sauber.docx   
-Seite 5  
 Härtefälle werden durch den Vorstand geregelt. 
 
 **8.5 Verleihung von Musikinstrumenten** 
@@ -205,9 +179,6 @@ Für alle vereinseigenen Instrumente, deren Wiederbeschaffungswert über 750€ 
 
 Beschlussfassendes Organ: Vorstand 
 
-
-vereinsordnung-mvb-2020-07-30-stand-20260311-sauber.docx   
-Seite 6  
 Bei musikalischen Aktivitäten außerhalb von Biberach ist der musikalische Leiter Gast des  Musikvereins. Bei Reisen in die Partnerstädte werden laut Schreiben von Kulturdezernent  Dr. Biege vom 19.2.2008 die Reisespesen von der Stadt übernommen 
 
 Das Gleiche gilt für die Vizedirigenten, wenn sie bei diesen Gelegenheiten dirigieren. 
@@ -254,15 +225,12 @@ Unterschriftenregelung: zwei Unterschriften (Vorsitzender und Geschäftsführer)
 
 • Mitgliederrundbriefen 
 
-
-vereinsordnung-mvb-2020-07-30-stand-20260311-sauber.docx   
-Seite 7  
 **10.4 Musikalischer Leiter** 
 
 ernennt Vizedirigenten   
 liefert Informationen zum Pressetext von Konzertveranstaltungen   
 liefert Informationen zum Konzertprogramm   
-bemüht sich um Nachwuchsgewinnung im Zusammenarbeit mit der Jugendorchesterinitiative (s.u. § 11\) 
+bemüht sich um Nachwuchsgewinnung in Zusammenarbeit mit der Jugendorchesterinitiative (s.u. § 11\) 
 
 beurteilt ob Aktive ihren musikalischen Pflichten nachkommen   
 schlägt dem Vorstand das musikalische Jahresprogramm vor 
@@ -305,11 +273,7 @@ Mitgliederpflege
 \- Hochzeitsansprachen   
 \- Zu- und Abgänge von Orchestermitgliedern an Vorstand berichten   
 Mitgliederführung   
-\- motivieren Mitglieder 
-
-
-vereinsordnung-mvb-2020-07-30-stand-20260311-sauber.docx   
-Seite 8  
+\- motivieren Mitglieder   
 \- delegieren Aufgaben   
 \- leiten Helfereinsätze   
 Konzertorganisation 
@@ -356,9 +320,6 @@ Uniformenlager verwalten
 Uniformen nach Rücksprache mit Vorstand nachbestellen    
 Kautionssparbuch für Uniformen führen 
 
-
-vereinsordnung-mvb-2020-07-30-stand-20260311-sauber.docx   
-Seite 9  
 **10.12 Instrumentenwart** 
 
 wird vom Vorstand ernannt   
@@ -399,8 +360,4 @@ Beschlussfassendes Organ: Vorstand
 
 MVB-Mitteilungen an die Öffentlichkeit werden vor Versand im Vorstand verteilt zur Diskussion. 
 
-Jugendorchesterinitiative \[entfernt\] 
-
-
-vereinsordnung-mvb-2020-07-30-stand-20260311-sauber.docx   
-Seite 10  
+Jugendorchesterinitiative \[entfernt\]   
